@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    { "source": "/api/:path*", "destination": "https://docforge-api-delta.vercel.app/:path*" },
     { "source": "/tools", "destination": "/index.html" },
     { "source": "/tools/:path*", "destination": "/index.html" },
     { "source": "/students", "destination": "/index.html" },

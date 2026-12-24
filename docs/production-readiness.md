@@ -10,6 +10,8 @@ The smoke tests exercise processing services directly. They do not replace brows
 
 Deploy the frontend as a Vite project with `frontend` as its root. The included Vercel configuration supports direct navigation to the application routes. The build command is `npm run build` and the output directory is `dist`.
 
+The current Vercel projects are [DocForge](https://docforge.vercel.app) and [the API](https://docforge-api-delta.vercel.app). The frontend rewrite points at the API project. If the API domain changes, update the rewrite in `frontend/vercel.json`.
+
 The API needs a Python host that supports the FastAPI application in `backend/app/main.py`. Route the frontend's `/api/*` requests to the API host without the `/api` prefix. Alternatively, set `VITE_API_BASE_URL` at build time to the API base URL if cross-origin requests are supported by the host.
 
 Vercel function request size, runtime and package limits may constrain document workloads. Office-to-PDF requires a rendering environment that provides Office or LibreOffice; the standard Vercel Python runtime does not provide these applications. Verify the full conversion and download workflow on the chosen backend host before declaring production readiness.
