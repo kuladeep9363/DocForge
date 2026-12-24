@@ -1,0 +1,1 @@
+"""Registered document operations."""

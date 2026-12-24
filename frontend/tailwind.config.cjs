@@ -1,0 +1,1 @@
+module.exports = { darkMode: "class", content: ["./index.html", "./src/**/*.{ts,tsx}"], theme: { extend: { colors: { canvas: "var(--canvas)", surface: "var(--surface)", ink: "var(--ink)", muted: "var(--muted)", accent: "var(--accent)" } } }, plugins: [] };

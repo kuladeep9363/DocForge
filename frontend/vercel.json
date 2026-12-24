@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/tools", "destination": "/index.html" },
+    { "source": "/tools/:path*", "destination": "/index.html" },
+    { "source": "/students", "destination": "/index.html" },
+    { "source": "/about", "destination": "/index.html" }
+  ]
+}
